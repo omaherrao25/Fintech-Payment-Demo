@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <include file="db/changelog/001-create-users-table.sql"/>
+    <include file="db/changelog/002-create-wallets-table.sql"/>
+    <include file="db/changelog/003-create-transactions-table.sql"/>
+    <include file="db/changelog/004-create-audit-logs-table.sql"/>
+    <include file="db/changelog/005-create-refresh-tokens-table.sql"/>
+    <include file="db/changelog/006-create-notifications-table.sql"/>
+    <include file="db/changelog/007-create-scheduled-transactions-table.sql"/>
+    <include file="db/changelog/008-seed-admin-user.sql"/>
+
+</databaseChangeLog>

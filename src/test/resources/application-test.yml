@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:16-alpine:///paydemo
+    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+  liquibase:
+    enabled: true
+
+jwt:
+  secret: test-secret-key-for-jwt-that-is-at-least-256-bits-long-for-hs256-algorithm
+  access-token-expiration-ms: 900000
+  refresh-token-expiration-ms: 604800000
+
+logging:
+  level:
+    com.fintech.paydemo: INFO
